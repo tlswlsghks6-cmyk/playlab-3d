@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2F 콘텐츠플레이랩</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#d9d7d2;font-family:Pretendard,'Malgun Gothic',sans-serif}canvas{display:block;touch-action:none;cursor:grab}
+#ui{position:fixed;left:20px;right:300px;bottom:18px;pointer-events:none;color:#222}#t{font-weight:700;font-size:15px;margin-bottom:8px}#h{font-size:12px;margin-top:8px}#t,#h{text-shadow:0 0 5px #fff,0 0 5px #fff}#v{display:flex;gap:6px;flex-wrap:wrap}
+#v button{pointer-events:auto;border:0;border-radius:6px;padding:8px 12px;font:inherit;font-size:13px;background:#ffffffe0;color:#222;cursor:pointer}#v button.on{background:#222;color:#fff}
+@media(max-width:1180px){#ui{right:20px}}
+#load{position:fixed;inset:0;display:grid;place-items:center;font-size:15px;color:#444;white-space:pre-wrap}
+#fbsave{display:none!important}</style></head>
+<body><div id="load">2층을 불러오는 중… (약 25MB, 인터넷 속도에 따라 잠시 걸립니다)</div><div id="ui"><div id="t">2F 콘텐츠플레이랩</div><div id="v"></div><div id="h">끌어서 둘러보기 · WASD/방향키로 걷기 · Shift 빠르게</div></div>
+<script src="data/2F.js"></script><script src="lights_2F.js"></script><script src="finish_2F.js"></script><script src="edit_2F.js"></script><script src="keymap.js"></script><script src="views.js"></script><script src="feedback.js"></script><script src="engine.min.js"></script></body></html>

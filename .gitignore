@@ -1,0 +1,11 @@
+.env*
+*.pptx
+*.pdf
+*.hwp
+*.hwpx
+*.xlsx
+*.skp
+*.dwg
+*.zip
+~$*
+Thumbs.db
