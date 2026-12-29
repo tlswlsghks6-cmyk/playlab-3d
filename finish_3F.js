@@ -1,10 +1,11 @@
 window.FINISH = {
-  floor: { size: 0.6, joint: 0.004, origin: [0, 12], color: '#8f8e88' },
-  ceiling: { joint: 0.005, color: '#e9e8e3', zones: [
-    { id: '넥스트', box: [51.65, 88.5, -1, 17], tile: [0.3, 0.6], origin: [0.083, 0] },
-    { id: '창고', box: [47.5, 51.65, 11.65, 17], tile: [0.3, 0.6], origin: [0.083, 0] },
+  ink: '#4e4a47',
+  floor: { size: 0.6, joint: 0.003, origin: [0, 12], color: '#4a4644' },
+  ceiling: { joint: 0.0, color: '#4e4a47', zones: [
+    { id: '넥스트', box: [51.65, 88.5, -1, 17], tile: [100, 100], origin: [25, 25] },
+    { id: '창고', box: [47.5, 51.65, 11.65, 17], tile: [100, 100], origin: [25, 25] },
   ] },
-  wall: { base: 0.1, baseColor: '#f1f0eb' },
+  wall: { base: 0.1, baseColor: '#f1f0eb', paint: { color: '#4e4a47', top: 2.95, box: [47.72, 87.53, -0.62, 16.42], skip: [51.6, 11.66] } },
   outside: { gain: 0.3, saturation: 1.35, tint: [1.2, 1.0, 0.7] },
 }
 ;(() => {

@@ -59,7 +59,7 @@ const STOOLS = [0, 1, 2, 3, 4].flatMap((i) => [0, 1, 2, 3, 4, 5].flatMap((j) => 
 const DOOR_H = 2.7
 const bays = (id, a, b, open, fold, panels) => open.map((o, i) => {
   const p = (t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]
-  return { type: 'folding', id: id + '-' + (i + 1), from: p(i / open.length), to: p((i + 1) / open.length), h: DOOR_H, panels, open: o, fold }
+  return { type: 'folding', id: id + '-' + (i + 1), from: p(i / open.length), to: p((i + 1) / open.length), h: DOOR_H, panels, open: o, fold, mat: 'white' }
 })
 const wall = { g: ['wall', 'struct', 'frame', 'light'], vertical: true }
 const BZ = { u0: 34.09, u1: 34.242, uc: 34.166, r3: [51.576, 51.736, 51.656], s: 47.955, p1: [29.557, 29.703], p2: [23.157, 23.303], p3: [16.75, 16.902], p4: 11.746 }
@@ -218,8 +218,8 @@ window.EDIT = {
     { type: 'box', box: [15.5, 15.79, -0.4, 9.15, 0, 2.79], mat: 'white' },
     { type: 'box', box: [15.6, 15.765, 9.3, 11.75, 0, 2.79], mat: 'wall' },
     ...[[16.88, 17.31, 11.62, 11.83], [16.88, 17.31, 35.22, 35.4], [15.7, 16.07, 8.8, 9.36]].map(([a, b, c, d]) => ({ type: 'box', box: [a, b, c, d, 0, 2.79], mat: 'white' })),
-    ...bays('폴딩도어1', [17.03, 11.8], [17.03, 35.25], FOLD_1, -1, 11),
-    ...bays('폴딩도어2', [FOLD2_START, 9.17], [FOLD2_END, 9.17], FOLD_2, 1, 10),
+    ...bays('폴딩도어1', [17.03, 11.8], [17.03, 35.25], FOLD_1, -1, 13),
+    ...bays('폴딩도어2', [FOLD2_START, 9.17], [FOLD2_END, 9.17], FOLD_2, 1, 11),
     { type: 'box', id: '창고 복도쪽 벽', box: [STORE.u0, 49.734, 9.04, 9.19, 0, 2.79], mat: 'wall' },
     ...[[-0.55, STORE.door[0], 0], [STORE.door[1], 9.19, 0], [...STORE.door, STORE.h]].map(([a, b, h]) => ({ type: 'box', id: '창고 칸막이벽', box: [STORE.u0, STORE.u1, a, b, h, 2.79], mat: 'wall' })),
     { type: 'box', id: '창고 문짝', box: [STORE.u0 + 0.04, STORE.u0 + 0.08, STORE.door[0] + 0.01, STORE.door[1] - 0.01, 0.01, STORE.h - 0.01], mat: 'white' },
